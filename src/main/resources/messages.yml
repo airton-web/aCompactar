@@ -1,0 +1,17 @@
+commands:
+  no-permission: "%prefix%<gradient:#FF416C:#FF4B2B>Você não tem permissão para isso.</gradient>"
+  player-only: "%prefix%<gradient:#FF416C:#FF4B2B>Apenas jogadores podem usar este comando.</gradient>"
+
+messages:
+  reloaded: "%prefix%<gradient:#00C9FF:#92FE9D>Configuração recarregada com sucesso!</gradient>"
+  usage-admin: "%prefix%<gradient:#FF416C:#FF4B2B>Uso:</gradient> &f/acompactar reload"
+
+  compacted: "%prefix%<gradient:#00C9FF:#92FE9D>Você compactou</gradient> &f%units% <gradient:#00C9FF:#92FE9D>itens em</gradient> &f%items% <gradient:#00C9FF:#92FE9D>compactado(s)!</gradient>"
+  nothing-to-compact: "%prefix%<gradient:#FF416C:#FF4B2B>Você não tem itens suficientes para compactar.</gradient>"
+  uncompacted: "%prefix%<gradient:#00C9FF:#92FE9D>Você descompactou</gradient> &f%units% <gradient:#00C9FF:#92FE9D>itens!</gradient>"
+  hold-compacted: "%prefix%<gradient:#FF416C:#FF4B2B>Segure um item compactado na mão principal.</gradient>"
+  inventory-full: "%prefix%<gradient:#FF416C:#FF4B2B>Seu inventário está cheio!</gradient>"
+  cannot-use-compacted: "%prefix%<gradient:#FF416C:#FF4B2B>Você não pode usar ou plantar um item compactado!</gradient>"
+
+  auto-on: "%prefix%<gradient:#00C9FF:#92FE9D>Auto-compactar ativado!</gradient>"
+  auto-off: "%prefix%<gradient:#FF416C:#FF4B2B>Auto-compactar desativado.</gradient>"

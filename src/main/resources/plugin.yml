@@ -1,0 +1,30 @@
+name: aCompactar
+version: '1.0.0'
+main: com.acompactar.ACompactar
+api-version: '1.21'
+description: Compactador de itens de farm e minérios (até 1 inventário por item).
+prefix: aCompactar
+
+commands:
+  compactar:
+    description: Compacta itens do inventário (até 2304 por item)
+    aliases: [comp]
+    usage: /<command> [menu|auto]
+    permission: acompactar.usar
+  descompactar:
+    description: Descompacta o item compactado na sua mão
+    aliases: [descomp]
+    usage: /<command>
+    permission: acompactar.usar
+  acompactar:
+    description: Comando administrativo do aCompactar
+    usage: /<command> reload
+    permission: acompactar.admin
+
+permissions:
+  acompactar.usar:
+    description: Permite usar /compactar e /descompactar
+    default: true
+  acompactar.admin:
+    description: Acesso administrativo do aCompactar
+    default: op

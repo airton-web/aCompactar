@@ -1,0 +1,66 @@
+prefix: "<dark_gray>[<gradient:#00C9FF:#92FE9D>aCompactar</gradient><dark_gray>]<white> "
+
+small-caps:
+  enabled: true
+
+options:
+  # 36 slots x 64 = 2304 (1 inventário completo por item compactado)
+  max-per-item: 2304
+  # Quantidade mínima para compactar um grupo de itens
+  min-to-compact: 2
+  # Intervalo em ticks do modo auto-compactar (40 = 2 segundos)
+  auto-interval-ticks: 40
+
+# Itens comuns (sem tag do aFarm) que também podem ser compactados
+compactable-materials:
+  - WHEAT
+  - POTATO
+  - CARROT
+  - BEETROOT
+  - NETHER_WART
+  - PUMPKIN
+  - MELON_SLICE
+  - SUGAR_CANE
+  - COCOA_BEANS
+  - CACTUS
+  - BAMBOO
+  - COAL
+  - COPPER_INGOT
+  - IRON_INGOT
+  - GOLD_INGOT
+  - LAPIS_LAZULI
+  - REDSTONE
+  - QUARTZ
+  - AMETHYST_SHARD
+  - DIAMOND
+  - EMERALD
+  - NETHERITE_INGOT
+
+display-names:
+  trigo: "Trigo"
+  batata: "Batata"
+  cenoura: "Cenoura"
+  fungo: "Fungo"
+  abobora: "Abóbora"
+  melancia: "Melancia"
+  cana: "Cana"
+  cacau: "Cacau"
+  wheat: "Trigo"
+  potato: "Batata"
+  carrot: "Cenoura"
+  nether_wart: "Fungo"
+  pumpkin: "Abóbora"
+  melon_slice: "Melancia"
+  sugar_cane: "Cana"
+  cocoa_beans: "Cacau"
+  coal: "Carvão"
+  copper_ingot: "Cobre"
+  iron_ingot: "Ferro"
+  gold_ingot: "Ouro"
+  lapis_lazuli: "Lápis-Lazúli"
+  redstone: "Redstone"
+  quartz: "Quartzo"
+  amethyst_shard: "Ametista"
+  diamond: "Diamante"
+  emerald: "Esmeralda"
+  netherite_ingot: "Netherite"
