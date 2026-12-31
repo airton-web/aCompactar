@@ -11,7 +11,7 @@ import java.io.File;
 
 public class ConfigManager {
 
-    private static final String DEFAULT_PREFIX = "<dark_gray>[<gradient:#00C9FF:#92FE9D>aCompactar</gradient><dark_gray>]<white> ";
+    private static final String DEFAULT_PREFIX = "";
 
     private final ACompactar plugin;
     private FileConfiguration messages;
